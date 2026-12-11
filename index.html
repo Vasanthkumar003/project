@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBook | Movie Ticket Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">CINE<span>BOOK.</span></a>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#bookings">My Bookings</a>
+        </nav>
+
+        <div class="nav-right">
+            <span class="location">📍 Hyderabad</span>
+            <button class="login-btn">Sign In</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">YOUR CINEMA EXPERIENCE STARTS HERE</span>
+
+            <h1>Movies are better<br>on the <span>BIG SCREEN.</span></h1>
+
+            <p>Discover the latest blockbusters, choose your favourite seats and book your tickets effortlessly.</p>
+
+            <a href="#movies" class="primary-btn">Explore Movies →</a>
+        </div>
+
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Movies Section -->
+    <main class="main-container" id="movies">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">NOW SHOWING</span>
+                <h2>Trending Movies</h2>
+            </div>
+
+            <input type="text" id="searchInput" placeholder="Search movies...">
+        </div>
+
+        <div class="movie-container" id="movie-list"></div>
+
+    </main>
+
+    <!-- Bookings Section -->
+    <section class="booking-section" id="bookings">
+        <div class="main-container">
+            <span class="section-label">YOUR ACTIVITY</span>
+            <h2>My Bookings</h2>
+
+            <div id="booking-list" class="booking-list">
+                <p class="empty-message">Your bookings will appear here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">CINE<span>BOOK.</span></a>
+        <p>© 2026 CineBook. All rights reserved.</p>
+        <p>Made for movie lovers 🎬</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
